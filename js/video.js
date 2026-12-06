@@ -7,9 +7,6 @@ window.addEventListener("load", function() {
 	video.autoplay = false;
 	video.loop = false;
 
-	// Set the initial volume
-	document.querySelector("#volume").textContent = video.volume * 100 + "%";
-
 	// Play button and update volume display
 	document.querySelector("#play").addEventListener("click", function() {
 		console.log("Play Video");
